@@ -1,0 +1,6 @@
+{
+  "name": "Control Vial Santa Marta",
+  "description": "Aplicación web para reportar mal parqueo e invasión del espacio público en Santa Marta, calcular criticidad y visualizar puntos críticos en mapa de calor.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
