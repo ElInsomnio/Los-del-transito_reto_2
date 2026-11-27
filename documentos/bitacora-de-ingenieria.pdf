@@ -1,0 +1,284 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+5 0 obj
+<< /Length 11446 >>
+stream
+BT /F1 8.50 Tf 0.392 0.455 0.545 rg 1 0 0 1 44.00 766.00 Tm (Universidad del Magdalena \267 Introducci\363n a la Ingenier\355a de Sistemas \267 Reto No. 2) Tj ET
+BT /F2 8.50 Tf 0.118 0.227 0.541 rg 1 0 0 1 478.39 766.00 Tm (Bit\341cora de ingenier\355a) Tj ET
+q 1.40 w 0.118 0.227 0.541 RG 44.00 758.00 m 568.00 758.00 l S Q
+q 0.70 w 0.796 0.835 0.882 RG 44.00 46.00 m 568.00 46.00 l S Q
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 1 0 0 1 44.00 32.00 Tm (Control Vial Santa Marta - Corredor Carrera 22 \(Cootransmag - Unimag\) y Calle 29H3) Tj ET
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 1 0 0 1 520.77 32.00 Tm (P\341gina 1 de 3) Tj ET
+BT /F2 18.50 Tf 0.059 0.090 0.165 rg 1 0 0 1 44.00 734.00 Tm (Bit\341cora de Ingenier\355a e Iteraci\363n) Tj ET
+BT /F1 10.50 Tf 0.200 0.255 0.333 rg 1 0 0 1 44.00 718.00 Tm (Control de mal parqueo e invasi\363n del espacio p\372blico en Santa Marta) Tj ET
+BT /F3 8.60 Tf 0.278 0.333 0.412 rg 1 0 0 1 44.00 704.00 Tm (Registro cronol\363gico completo de todos los cambios realizados en el c\363digo desde la creaci\363n inicial del prototipo web.) Tj ET
+q 0.973 0.980 0.988 rg 0.80 w 0.796 0.835 0.882 RG 49.00 695.00 m 563.00 695.00 l 565.76 695.00 568.00 692.76 568.00 690.00 c 568.00 657.00 l 568.00 654.24 565.76 652.00 563.00 652.00 c 49.00 652.00 l 46.24 652.00 44.00 654.24 44.00 657.00 c 44.00 690.00 l 44.00 692.76 46.24 695.00 49.00 695.00 c B Q
+q 0.118 0.227 0.541 rg 44.50 652.50 3.50 42.00 re f Q
+BT /F2 8.60 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 682.00 Tm (Integrantes del grupo) Tj ET
+BT /F1 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 670.00 Tm (\225 Esteban Castellon \227 C\363digo: 2026214050) Tj ET
+BT /F1 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 314.00 670.00 Tm (\225 David Espinoza \227 C\363digo: 2026214089) Tj ET
+BT /F1 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 658.00 Tm (\225 Camilo Machado \227 C\363digo: 2026214036) Tj ET
+BT /F1 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 314.00 658.00 Tm (\225 Jesus Cardenas \227 C\363digo: 2026214086) Tj ET
+BT /F2 11.50 Tf 0.118 0.227 0.541 rg 1 0 0 1 44.00 634.00 Tm (1. Reglas de criticidad y justificaci\363n de pesos \(criterios.json y vias.json\)) Tj ET
+q 0.886 0.910 0.941 rg 0.70 w 0.796 0.835 0.882 RG 44.00 606.00 524.00 20.00 re B Q
+BT /F2 8.40 Tf 0.059 0.090 0.165 rg 1 0 0 1 51.00 613.00 Tm (Componente) Tj ET
+BT /F2 8.40 Tf 0.059 0.090 0.165 rg 1 0 0 1 143.00 613.00 Tm (Valores vigentes en criterios.json) Tj ET
+BT /F2 8.40 Tf 0.059 0.090 0.165 rg 1 0 0 1 375.00 613.00 Tm (Justificaci\363n operativa) Tj ET
+q 1.000 1.000 1.000 rg 0.70 w 0.796 0.835 0.882 RG 44.00 575.00 524.00 31.00 re B Q
+q 0.60 w 0.886 0.910 0.941 RG 136.00 606.00 m 136.00 575.00 l S Q
+q 0.60 w 0.886 0.910 0.941 RG 368.00 606.00 m 368.00 575.00 l S Q
+BT /F2 8.30 Tf 0.059 0.090 0.165 rg 1 0 0 1 51.00 594.00 Tm (Categor\355a) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 143.00 594.00 Tm (doble_fila: 3 pts \267 bloqueo_rampa_cebra_paradero: 3 pts) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 143.00 583.00 Tm (\267 invasion_anden: 2 pts) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 594.00 Tm (M\341ximo peso a obstrucciones de carril activo o) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 583.00 Tm (cruces vulnerables.) Tj ET
+q 0.973 0.980 0.988 rg 0.70 w 0.796 0.835 0.882 RG 44.00 544.00 524.00 31.00 re B Q
+q 0.60 w 0.886 0.910 0.941 RG 136.00 575.00 m 136.00 544.00 l S Q
+q 0.60 w 0.886 0.910 0.941 RG 368.00 575.00 m 368.00 544.00 l S Q
+BT /F2 8.30 Tf 0.059 0.090 0.165 rg 1 0 0 1 51.00 563.00 Tm (Tipo de v\355a) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 143.00 563.00 Tm (arterial: 3 pts \(Carrera 22 y Calle 29H3\) \267 secundaria: 1 pt) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 143.00 552.00 Tm (\(El Mayor / aleda\361as\)) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 563.00 Tm (Prioriza corredores con alta carga vehicular y) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 552.00 Tm (peatonal universitaria.) Tj ET
+q 1.000 1.000 1.000 rg 0.70 w 0.796 0.835 0.882 RG 44.00 513.00 524.00 31.00 re B Q
+q 0.60 w 0.886 0.910 0.941 RG 136.00 544.00 m 136.00 513.00 l S Q
+q 0.60 w 0.886 0.910 0.941 RG 368.00 544.00 m 368.00 513.00 l S Q
+BT /F2 8.30 Tf 0.059 0.090 0.165 rg 1 0 0 1 51.00 532.00 Tm (Franja horaria) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 143.00 532.00 Tm (pico: 3 pts \(06:30-08:30, 11:30-14:00, 17:00-19:30\) \267) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 143.00 521.00 Tm (valle: 1 pt) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 532.00 Tm (Refleja horas de ingreso/salida acad\351mica y) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 521.00 Tm (mayor congesti\363n.) Tj ET
+q 0.973 0.980 0.988 rg 0.70 w 0.796 0.835 0.882 RG 44.00 482.00 524.00 31.00 re B Q
+q 0.60 w 0.886 0.910 0.941 RG 136.00 513.00 m 136.00 482.00 l S Q
+q 0.60 w 0.886 0.910 0.941 RG 368.00 513.00 m 368.00 482.00 l S Q
+BT /F2 8.30 Tf 0.059 0.090 0.165 rg 1 0 0 1 51.00 501.00 Tm (Niveles \(0-9\)) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 143.00 501.00 Tm (Bajo: 0-4 pts \267 Medio: 5-6 pts \267 Alto: 7-9 pts) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 501.00 Tm (Permite c\341lculo manual directo \(Categor\355a + V\355a +) Tj ET
+BT /F1 8.30 Tf 0.200 0.255 0.333 rg 1 0 0 1 375.00 490.00 Tm (Franja\).) Tj ET
+BT /F2 11.50 Tf 0.118 0.227 0.541 rg 1 0 0 1 44.00 462.00 Tm (2. Bit\341cora de iteraci\363n) Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 453.00 m 562.00 453.00 l 565.31 453.00 568.00 450.31 568.00 447.00 c 568.00 265.20 l 568.00 261.89 565.31 259.20 562.00 259.20 c 50.00 259.20 l 46.69 259.20 44.00 261.89 44.00 265.20 c 44.00 447.00 l 44.00 450.31 46.69 453.00 50.00 453.00 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 453.00 m 562.00 453.00 l 565.31 453.00 568.00 450.31 568.00 447.00 c 568.00 436.00 l 568.00 432.69 565.31 430.00 562.00 430.00 c 50.00 430.00 l 46.69 430.00 44.00 432.69 44.00 436.00 c 44.00 447.00 l 44.00 450.31 46.69 453.00 50.00 453.00 c B Q
+q 0.937 0.965 1.000 rg 44.50 429.80 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 430.00 m 568.00 430.00 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 438.00 Tm (Iteraci\363n 1 - Creaci\363n inicial del prototipo web \(Reto No. 2\)) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 415.00 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 415.00 Tm (Construcci\363n inicial de la aplicaci\363n web 'Control Vial Santa Marta' a partir de los requerimientos RF-01) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 403.60 Tm (a RF-06 y casos de uso CU-01 a CU-04.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 388.20 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 388.20 Tm (Se cre\363 el prototipo en React + TypeScript + Vite + Tailwind CSS + Leaflet con cuatro vistas \(Tablero,) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 376.80 Tm (Captura r\341pida, Resumen operativo y Reglas y datos\), m\363dulos separados \(captura.ts, criticidad.ts,) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 365.40 Tm (filtros.ts, resumen.ts\) y archivos JSON iniciales.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 350.00 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 350.00 Tm (Al evaluar la primera versi\363n en navegador, la estructura cumpl\355a el c\341lculo desacoplado de criticidad,) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 338.60 Tm (el cron\363metro < 30 s, los filtros din\341micos y las reglas operativas R1-R5, quedando lista para cargar la) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 327.20 Tm (zona y reportes definitivos.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 311.80 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 311.80 Tm (Se configur\363 la carga externa desde public/datos/ \(criterios.json, vias.json, reportes.json\) con) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 300.40 Tm (persistencia en localStorage, exportaci\363n/importaci\363n JSON sin duplicados y bot\363n de recarga de) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 289.00 Tm (criterios.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 273.60 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 273.60 Tm (Creaci\363n inicial del sistema web siguiendo la arquitectura y requerimientos del documento Reto No. 2.) Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 248.20 m 562.00 248.20 l 565.31 248.20 568.00 245.51 568.00 242.20 c 568.00 83.20 l 568.00 79.89 565.31 77.20 562.00 77.20 c 50.00 77.20 l 46.69 77.20 44.00 79.89 44.00 83.20 c 44.00 242.20 l 44.00 245.51 46.69 248.20 50.00 248.20 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 248.20 m 562.00 248.20 l 565.31 248.20 568.00 245.51 568.00 242.20 c 568.00 231.20 l 568.00 227.89 565.31 225.20 562.00 225.20 c 50.00 225.20 l 46.69 225.20 44.00 227.89 44.00 231.20 c 44.00 242.20 l 44.00 245.51 46.69 248.20 50.00 248.20 c B Q
+q 0.937 0.965 1.000 rg 44.50 225.00 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 225.20 m 568.00 225.20 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 233.20 Tm (Iteraci\363n 2 - Dependencias locales, rutas est\341ticas y aislamiento de versiones en localStorage) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 210.20 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 210.20 Tm (Resoluci\363n de conflicto de dependencias \(esbuild vs vite\) en entorno local y ajuste para evitar que los) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 198.80 Tm (datos guardados de versiones anteriores contaminen compilaciones nuevas.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 183.40 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 183.40 Tm (En la instalaci\363n local de npm fallaba la resoluci\363n de esbuild@0.25.12 frente a vite 8; adem\341s, al) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 172.00 Tm (desplegar nuevas versiones en GitHub Pages, localStorage conservaba registros de versiones pasadas.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 156.60 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 156.60 Tm (La captura de consola mostr\363 el error ERESOLVE de npm y el tablero segu\355a mostrando reportes) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 145.20 Tm (cacheados tras actualizar el repositorio.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 129.80 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 129.80 Tm (Se actualiz\363 esbuild a ^0.28.0 en package.json, se configur\363 base: './' e inyecci\363n de) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 118.40 Tm (__APP_BUILD_ID__ en vite.config.ts, y se a\361adi\363 sincronizarBuildLocalStorage\(\) en captura.ts para) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 107.00 Tm (limpiar cach\351 local ante cada nuevo build.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 91.60 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 91.60 Tm (Ajuste de dependencias, compilaci\363n est\341tica y aislamiento de almacenamiento local por versi\363n.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 9139 >>
+stream
+BT /F1 8.50 Tf 0.392 0.455 0.545 rg 1 0 0 1 44.00 766.00 Tm (Universidad del Magdalena \267 Introducci\363n a la Ingenier\355a de Sistemas \267 Reto No. 2) Tj ET
+BT /F2 8.50 Tf 0.118 0.227 0.541 rg 1 0 0 1 478.39 766.00 Tm (Bit\341cora de ingenier\355a) Tj ET
+q 1.40 w 0.118 0.227 0.541 RG 44.00 758.00 m 568.00 758.00 l S Q
+q 0.70 w 0.796 0.835 0.882 RG 44.00 46.00 m 568.00 46.00 l S Q
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 1 0 0 1 44.00 32.00 Tm (Control Vial Santa Marta - Corredor Carrera 22 \(Cootransmag - Unimag\) y Calle 29H3) Tj ET
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 1 0 0 1 517.66 32.00 Tm (P\341gina 2 de 3) Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 740.00 m 562.00 740.00 l 565.31 740.00 568.00 737.31 568.00 734.00 c 568.00 563.60 l 568.00 560.29 565.31 557.60 562.00 557.60 c 50.00 557.60 l 46.69 557.60 44.00 560.29 44.00 563.60 c 44.00 734.00 l 44.00 737.31 46.69 740.00 50.00 740.00 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 740.00 m 562.00 740.00 l 565.31 740.00 568.00 737.31 568.00 734.00 c 568.00 723.00 l 568.00 719.69 565.31 717.00 562.00 717.00 c 50.00 717.00 l 46.69 717.00 44.00 719.69 44.00 723.00 c 44.00 734.00 l 44.00 737.31 46.69 740.00 50.00 740.00 c B Q
+q 0.937 0.965 1.000 rg 44.50 716.80 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 717.00 m 568.00 717.00 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 725.00 Tm (Iteraci\363n 3 - Carga de reportes de campo, remapeo de cuadras y campos de revisi\363n) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 702.00 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 702.00 Tm ("aqui estan los reportes, a\361adelos y agrega las caracteristicas que falten, ademas de cambiar las) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 690.60 Tm (cuadras por las que estan en esta web.") Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 675.20 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 675.20 Tm (El archivo reportes.json adjunto tra\355a c\363digos gen\351ricos \(T1-T8\), el actor 'particular' y notas) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 663.80 Tm (\(observaciones, revisar\) no contempladas a\372n en la interfaz.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 648.40 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 648.40 Tm (Al cruzar el JSON con vias.json y tipos de TypeScript, las cuadras no coincid\355an con el corredor) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 637.00 Tm (Carrera 22 / Calle 29H3 y las notas de campo no se mostraban.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 621.60 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 621.60 Tm (Se normaliz\363 'particular' -> 'vehiculo_particular', se remapearon cuadras y coordenadas a las 31 v\355as) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 610.20 Tm (reales de vias.json, y se a\361adieron observaciones/revisar en captura, popups, filtros \(soloPorRevisar\) y) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 598.80 Tm (tabla.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 583.40 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 583.40 Tm ("aqui estan los reportes, a\361adelos y agrega las caracteristicas que falten, ademas de cambiar las) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 572.00 Tm (cuadras por las que estan en esta web.") Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 544.60 m 562.00 544.60 l 565.31 544.60 568.00 541.91 568.00 538.60 c 568.00 368.20 l 568.00 364.89 565.31 362.20 562.00 362.20 c 50.00 362.20 l 46.69 362.20 44.00 364.89 44.00 368.20 c 44.00 538.60 l 44.00 541.91 46.69 544.60 50.00 544.60 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 544.60 m 562.00 544.60 l 565.31 544.60 568.00 541.91 568.00 538.60 c 568.00 527.60 l 568.00 524.29 565.31 521.60 562.00 521.60 c 50.00 521.60 l 46.69 521.60 44.00 524.29 44.00 527.60 c 44.00 538.60 l 44.00 541.91 46.69 544.60 50.00 544.60 c B Q
+q 0.937 0.965 1.000 rg 44.50 521.40 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 521.60 m 568.00 521.60 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 529.60 Tm (Iteraci\363n 4 - Correcci\363n del mapa de calor, carga de fotos reales y nitidez en subidas) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 506.60 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 506.60 Tm ("el mapa de calor no funciona, y aqui estan todas las fotos de los autos, ademas necesito que a la hora) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 495.20 Tm (de subir una imagen sea visible y no se da\361e al ponerla en la web") Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 479.80 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 479.80 Tm (El c\363digo invocaba L.heatLayer\(...\) \(ausente en la versi\363n ESM leaflet.heat 1.0.1\) y pixelaba por) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 468.40 Tm (completo cualquier foto subida en captura.ts, dej\341ndola irreconocible.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 453.00 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 453.00 Tm (En el tablero no aparec\355a la capa t\351rmica sobre el mapa y al adjuntar una fotograf\355a en 'Captura r\341pida') Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 441.60 Tm (la vista previa se ve\355a totalmente pixelada.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 426.20 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 426.20 Tm (Se migr\363 a new HeatLayer\(...\) de leaflet.heat, se integraron 29 fotos reales en public/fotos/ con vista) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 414.80 Tm (ampliada sin recorte y se cambi\363 el pixelado total por redimensionado n\355tido \(<=1024 px\) con) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 403.40 Tm (difuminado puntual opcional.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 388.00 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 388.00 Tm ("el mapa de calor no funciona, y aqui estan todas las fotos de los autos, ademas necesito que a la hora) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 376.60 Tm (de subir una imagen sea visible y no se da\361e al ponerla en la web") Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 349.20 m 562.00 349.20 l 565.31 349.20 568.00 346.51 568.00 343.20 c 568.00 207.00 l 568.00 203.69 565.31 201.00 562.00 201.00 c 50.00 201.00 l 46.69 201.00 44.00 203.69 44.00 207.00 c 44.00 343.20 l 44.00 346.51 46.69 349.20 50.00 349.20 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 349.20 m 562.00 349.20 l 565.31 349.20 568.00 346.51 568.00 343.20 c 568.00 332.20 l 568.00 328.89 565.31 326.20 562.00 326.20 c 50.00 326.20 l 46.69 326.20 44.00 328.89 44.00 332.20 c 44.00 343.20 l 44.00 346.51 46.69 349.20 50.00 349.20 c B Q
+q 0.937 0.965 1.000 rg 44.50 326.00 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 326.20 m 568.00 326.20 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 334.20 Tm (Iteraci\363n 5 - Eliminaci\363n individual de reportes y depuraci\363n de registros sin foto) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 311.20 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 311.20 Tm ("a\361ade una opcion para eliminar reportes y elimina los reportes sin una foto de referencia") Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 295.80 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 295.80 Tm (Solo exist\355a un bot\363n para borrar todos los locales y el archivo reportes.json inclu\355a el registro) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 284.40 Tm (MP-030 sin archivo de fotograf\355a en public/fotos/.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 269.00 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 269.00 Tm (Al auditar la tabla de registros contra las 29 fotograf\355as entregadas, MP-030 quedaba sin imagen de) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 257.60 Tm (respaldo y no se pod\355a eliminar puntualmente.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 242.20 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 242.20 Tm (Se elimin\363 MP-030 de reportes.json, se a\361adi\363 persistencia de IDs eliminados) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 230.80 Tm (\(STORAGE_KEY_ELIMINADOS\) y botones de eliminaci\363n con confirmaci\363n en popups y tabla.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 215.40 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 215.40 Tm ("a\361ade una opcion para eliminar reportes y elimina los reportes sin una foto de referencia") Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 8550 >>
+stream
+BT /F1 8.50 Tf 0.392 0.455 0.545 rg 1 0 0 1 44.00 766.00 Tm (Universidad del Magdalena \267 Introducci\363n a la Ingenier\355a de Sistemas \267 Reto No. 2) Tj ET
+BT /F2 8.50 Tf 0.118 0.227 0.541 rg 1 0 0 1 478.39 766.00 Tm (Bit\341cora de ingenier\355a) Tj ET
+q 1.40 w 0.118 0.227 0.541 RG 44.00 758.00 m 568.00 758.00 l S Q
+q 0.70 w 0.796 0.835 0.882 RG 44.00 46.00 m 568.00 46.00 l S Q
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 1 0 0 1 44.00 32.00 Tm (Control Vial Santa Marta - Corredor Carrera 22 \(Cootransmag - Unimag\) y Calle 29H3) Tj ET
+BT /F1 8.00 Tf 0.392 0.455 0.545 rg 1 0 0 1 517.66 32.00 Tm (P\341gina 3 de 3) Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 740.00 m 562.00 740.00 l 565.31 740.00 568.00 737.31 568.00 734.00 c 568.00 597.80 l 568.00 594.49 565.31 591.80 562.00 591.80 c 50.00 591.80 l 46.69 591.80 44.00 594.49 44.00 597.80 c 44.00 734.00 l 44.00 737.31 46.69 740.00 50.00 740.00 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 740.00 m 562.00 740.00 l 565.31 740.00 568.00 737.31 568.00 734.00 c 568.00 723.00 l 568.00 719.69 565.31 717.00 562.00 717.00 c 50.00 717.00 l 46.69 717.00 44.00 719.69 44.00 723.00 c 44.00 734.00 l 44.00 737.31 46.69 740.00 50.00 740.00 c B Q
+q 0.937 0.965 1.000 rg 44.50 716.80 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 717.00 m 568.00 717.00 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 725.00 Tm (Iteraci\363n 6 - Opci\363n para mover reportes y reubicar su posici\363n en el mapa) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 702.00 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 702.00 Tm ("a\361ade una opcion para mover de lugar los reportes y su posicion en el mapa") Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 686.60 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 686.60 Tm (Las coordenadas y la cuadra de un reporte guardado o precargado quedaban fijas sin posibilidad de) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 675.20 Tm (correcci\363n directa sobre el mapa.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 659.80 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 659.80 Tm (Al revisar la posici\363n exacta de varios puntos en Carrera 22 y Calle 29H3 se requiri\363 reubicar) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 648.40 Tm (marcadores sin borrar y reingresar el reporte.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 633.00 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 633.00 Tm (Se implement\363 manejarMoverReporte en App.tsx \(recalculando la criticidad\), un pin arrastrable con) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 621.60 Tm (selector de cuadra en MapaSantaMarta.tsx y un modal de reubicaci\363n en VistaDatosYReglas.tsx.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 606.20 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 606.20 Tm ("a\361ade una opcion para mover de lugar los reportes y su posicion en el mapa") Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 578.80 m 562.00 578.80 l 565.31 578.80 568.00 576.11 568.00 572.80 c 568.00 413.80 l 568.00 410.49 565.31 407.80 562.00 407.80 c 50.00 407.80 l 46.69 407.80 44.00 410.49 44.00 413.80 c 44.00 572.80 l 44.00 576.11 46.69 578.80 50.00 578.80 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 578.80 m 562.00 578.80 l 565.31 578.80 568.00 576.11 568.00 572.80 c 568.00 561.80 l 568.00 558.49 565.31 555.80 562.00 555.80 c 50.00 555.80 l 46.69 555.80 44.00 558.49 44.00 561.80 c 44.00 572.80 l 44.00 576.11 46.69 578.80 50.00 578.80 c B Q
+q 0.937 0.965 1.000 rg 44.50 555.60 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 555.80 m 568.00 555.80 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 563.80 Tm (Iteraci\363n 7 - Correcci\363n de desplazamiento y reconstrucci\363n de capas al mover ubicaci\363n) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 540.80 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 540.80 Tm ("al mover la ubicacion el mapa se da\361a, arregla eso") Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 525.40 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 525.40 Tm (Al entrar al modo mover, un banner empujaba el mapa hacia abajo sin invalidateSize\(\), se) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 514.00 Tm (destru\355a/recreaba HeatLayer en cada clic, y SelectorMapaCaptura lanzaba panTo animado tras) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 502.60 Tm (arrastrar.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 487.20 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 487.20 Tm (El mapa se desalineaba, los clics ca\355an desplazados respecto al cursor y otros puntos cercanos abr\355an) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 475.80 Tm (popups interceptando la reubicaci\363n.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 460.40 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 460.40 Tm (La barra de movimiento se volvi\363 flotante dentro del contenedor, HeatLayer pas\363 a actualizarse con) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 449.00 Tm (setLatLngs, se a\361adi\363 ResizeObserver al selector modal y se desactivaron popups durante el) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 437.60 Tm (movimiento.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 422.20 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 422.20 Tm ("al mover la ubicacion el mapa se da\361a, arregla eso") Tj ET
+q 1.000 1.000 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 394.80 m 562.00 394.80 l 565.31 394.80 568.00 392.11 568.00 388.80 c 568.00 241.20 l 568.00 237.89 565.31 235.20 562.00 235.20 c 50.00 235.20 l 46.69 235.20 44.00 237.89 44.00 241.20 c 44.00 388.80 l 44.00 392.11 46.69 394.80 50.00 394.80 c B Q
+q 0.937 0.965 1.000 rg 0.80 w 0.796 0.835 0.882 RG 50.00 394.80 m 562.00 394.80 l 565.31 394.80 568.00 392.11 568.00 388.80 c 568.00 377.80 l 568.00 374.49 565.31 371.80 562.00 371.80 c 50.00 371.80 l 46.69 371.80 44.00 374.49 44.00 377.80 c 44.00 388.80 l 44.00 392.11 46.69 394.80 50.00 394.80 c B Q
+q 0.937 0.965 1.000 rg 44.50 371.60 523.00 5.20 re f Q
+q 0.70 w 0.859 0.918 0.996 RG 44.00 371.80 m 568.00 371.80 l S Q
+BT /F2 9.40 Tf 0.118 0.227 0.541 rg 1 0 0 1 56.00 379.80 Tm (Iteraci\363n 8 - Correcci\363n definitiva de clases CSS de Leaflet y respaldo de teselas) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 356.80 Tm (Lo que se pidi\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 356.80 Tm ("el mapa se sigue da\361ando" \(con captura mostrando el mapa sin calles y fondo gris claro\)) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 341.40 Tm (Lo que entreg\363:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 341.40 Tm (El div del mapa ten\355a una prop className din\341mica en React para el cursor de cruz; al activarla, React) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 330.00 Tm (sobrescrib\355a las clases internas de Leaflet \(leaflet-container, leaflet-grab, etc.\) y borraba el fondo y el) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 318.60 Tm (render de teselas.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 303.20 Tm (C\363mo lo notaron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 303.20 Tm (En la captura enviada durante el movimiento de MP-002 se observ\363 la capa de calor y puntos flotando) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 291.80 Tm (sobre #f1f5f9 \(bg-slate-100\) sin las calles de OpenStreetMap.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 276.40 Tm (C\363mo lo corrigieron:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 276.40 Tm (Se dej\363 className='h-full w-full' totalmente est\341tico en el contenedor de Leaflet \(controlando) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 265.00 Tm (leaflet-crosshair v\355a L.DomUtil\) y se agreg\363 respaldo autom\341tico a CARTO Voyager ante tileerror.) Tj ET
+BT /F2 8.60 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.00 249.60 Tm (Instrucci\363n final:) Tj ET
+BT /F1 8.60 Tf 0.200 0.255 0.333 rg 1 0 0 1 152.00 249.60 Tm ("el mapa se sigue da\361ando" \(con captura del fallo\)) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000319 00000 n 
+0000000389 00000 n 
+0000011888 00000 n 
+0000012034 00000 n 
+0000021225 00000 n 
+0000021371 00000 n 
+0000029973 00000 n 
+0000030120 00000 n 
+trailer
+<< /Size 12 /Root 11 0 R >>
+startxref
+30170
+%%EOF
