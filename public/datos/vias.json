@@ -1,0 +1,250 @@
+[
+  {
+    "id": "CR22-C32-GLOR",
+    "nombre": "Carrera 22 entre Calle 32 y Glorieta Troncal",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.21905,
+    "lng": -74.18742
+  },
+  {
+    "id": "CR22-GLOR-COOT",
+    "nombre": "Carrera 22 entre Glorieta y Cootransmag",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.21998,
+    "lng": -74.18723
+  },
+  {
+    "id": "CR22-COOT-C29L2",
+    "nombre": "Carrera 22 frente a Cootransmag hasta Calle 29L2",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22066,
+    "lng": -74.18738
+  },
+  {
+    "id": "CR22-C29L2-C29L1",
+    "nombre": "Carrera 22 entre Calles 29L2 y 29L1",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22115,
+    "lng": -74.18758
+  },
+  {
+    "id": "C29L1-CR21E-CR22",
+    "nombre": "Calle 29L1 entre Carreras 21E y 22 (Costado Cootransmag)",
+    "sector": "El Mayor / Alrededores",
+    "tipo_via": "secundaria",
+    "lat": 11.22115,
+    "lng": -74.18833
+  },
+  {
+    "id": "CR22-C29L1-C29L",
+    "nombre": "Carrera 22 entre Calles 29L1 y 29L",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22143,
+    "lng": -74.18766
+  },
+  {
+    "id": "CR22-C29L-C29K4",
+    "nombre": "Carrera 22 entre Calles 29L y 29K4",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22171,
+    "lng": -74.18772
+  },
+  {
+    "id": "CR22-C29K4-C29K3",
+    "nombre": "Carrera 22 entre Calles 29K4 y 29K3",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22197,
+    "lng": -74.18778
+  },
+  {
+    "id": "CR22-C29K3-C29K2",
+    "nombre": "Carrera 22 entre Calles 29K3 y 29K2",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22241,
+    "lng": -74.18790
+  },
+  {
+    "id": "CR22-C29K2-C29K1",
+    "nombre": "Carrera 22 entre Calles 29K2 y 29K1",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22280,
+    "lng": -74.18796
+  },
+  {
+    "id": "CR22-C29K1-C29K",
+    "nombre": "Carrera 22 entre Calles 29K1 y 29K",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22304,
+    "lng": -74.18802
+  },
+  {
+    "id": "CR22-C29K-C29J2",
+    "nombre": "Carrera 22 entre Calles 29K y 29J2",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22332,
+    "lng": -74.18805
+  },
+  {
+    "id": "CR22-C29J2-C29J1",
+    "nombre": "Carrera 22 entre Calles 29J2 y 29J1",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22359,
+    "lng": -74.18810
+  },
+  {
+    "id": "CR22-C29J1-C29J",
+    "nombre": "Carrera 22 entre Calles 29J1 y 29J",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22385,
+    "lng": -74.18814
+  },
+  {
+    "id": "C29J-CR21E-CR22",
+    "nombre": "Calle 29J entre Carreras 21E y 22",
+    "sector": "El Mayor / Alrededores",
+    "tipo_via": "secundaria",
+    "lat": 11.22385,
+    "lng": -74.18877
+  },
+  {
+    "id": "CR22-C29J-C29I5",
+    "nombre": "Carrera 22 entre Calles 29J y 29I5",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22412,
+    "lng": -74.18818
+  },
+  {
+    "id": "CR22-C29I5-C29I4",
+    "nombre": "Carrera 22 entre Calles 29I5 y 29I4",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22439,
+    "lng": -74.18822
+  },
+  {
+    "id": "CR22-C29I4-C29I3",
+    "nombre": "Carrera 22 entre Calles 29I4 y 29I3",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22469,
+    "lng": -74.18828
+  },
+  {
+    "id": "CR22-C29I3-C29I1",
+    "nombre": "Carrera 22 entre Calles 29I3 y 29I1",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22514,
+    "lng": -74.18836
+  },
+  {
+    "id": "CR22-C29I1-C29I",
+    "nombre": "Carrera 22 entre Calles 29I1 y 29I",
+    "sector": "Vía Cootransmag - Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22560,
+    "lng": -74.18842
+  },
+  {
+    "id": "CR22-C29I-C29H3",
+    "nombre": "Carrera 22 entre Calle 29I y Calle 29H3 (Entrada Unimag)",
+    "sector": "Entrada Unimag",
+    "tipo_via": "arterial",
+    "lat": 11.22598,
+    "lng": -74.18854
+  },
+  {
+    "id": "C29H3-FERRO-CR21A",
+    "nombre": "Calle 29H3 entre Av. del Ferrocarril y Carrera 21A",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22307,
+    "lng": -74.19315
+  },
+  {
+    "id": "C29H3-CR21A-CR21A2",
+    "nombre": "Calle 29H3 entre Carreras 21A y 21A2",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22346,
+    "lng": -74.19266
+  },
+  {
+    "id": "C29H3-CR21A2-CR21A3",
+    "nombre": "Calle 29H3 entre Carreras 21A2 y 21A3",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22366,
+    "lng": -74.19244
+  },
+  {
+    "id": "C29H3-CR21A3-CR21B",
+    "nombre": "Calle 29H3 entre Carreras 21A3 y 21B",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22395,
+    "lng": -74.19205
+  },
+  {
+    "id": "C29H3-CR21B-CR21C",
+    "nombre": "Calle 29H3 entre Carreras 21B y 21C",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22429,
+    "lng": -74.19160
+  },
+  {
+    "id": "C29H3-CR21C-CR21C2",
+    "nombre": "Calle 29H3 entre Carreras 21C y 21C2",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22450,
+    "lng": -74.19132
+  },
+  {
+    "id": "C29H3-CR21C2-CR21C4",
+    "nombre": "Calle 29H3 entre Carreras 21C2 y 21C4",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22482,
+    "lng": -74.19088
+  },
+  {
+    "id": "C29H3-CR21C4-CR21B",
+    "nombre": "Calle 29H3 entre Carreras 21C4 y 21B (Portal Universitario)",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22512,
+    "lng": -74.19044
+  },
+  {
+    "id": "C29H3-CR21B-CR21E",
+    "nombre": "Calle 29H3 entre Carreras 21B y 21E (Portal Universitario)",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22564,
+    "lng": -74.18978
+  },
+  {
+    "id": "C29H3-CR21E-CR22",
+    "nombre": "Calle 29H3 entre Carrera 21E y Carrera 22 (Portal / Unimag)",
+    "sector": "Portal Universitario (Calle 29H3)",
+    "tipo_via": "arterial",
+    "lat": 11.22612,
+    "lng": -74.18902
+  }
+]
