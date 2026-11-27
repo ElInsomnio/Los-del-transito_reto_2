@@ -1,20 +1,15 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/f1dd874e-5b67-49ae-8ab9-fea14b5914c3
+Group Members
+• Esteban Castellon — Code: 2026214050 
+• David Espinoza — Code: 2026214089
+• Camilo Machado — Code: 2026214036 
+• Jesus Cardenas — Code: 2026214086
 
 ## Run Locally
 
 **Prerequisites:**  Node.js
 
-
-1. Install dependencies:
+1, Open folder in visual studio code
+2. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Run the app:
    `npm run dev`
